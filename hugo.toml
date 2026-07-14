@@ -1,0 +1,12 @@
+baseURL = "https://handsomeleft.github.io/hermes-blog/"
+languageCode = "zh-cn"
+title = "Hermes Blog"
+theme = "paper"
+enableGitInfo = false
+
+[params]
+  description = "Hermes Agent 技术博客"
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true

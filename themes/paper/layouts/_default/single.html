@@ -1,0 +1,9 @@
+{{ define "main" }}
+  <article>
+    {{ if .Title }}<h1>{{ .Title }}</h1>{{ end }}
+    {{ with .Params.tags }}
+      <p class="meta">{{ range . }}#{{ . }} {{ end }}</p>
+    {{ end }}
+    {{ .Content }}
+  </article>
+{{ end }}
